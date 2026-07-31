@@ -1,0 +1,157 @@
+/* ====================================================================
+   BIZ HAQIMIZDA / XIZMATLAR / MANZIL / FOOTER / FLOATING TELEGRAM
+   ==================================================================== */
+
+.about-section,
+.services-section,
+.contacts-section {
+  padding: 56px 20px;
+}
+
+.about-section {
+  background: var(--color-bg-soft);
+  text-align: center;
+}
+
+.about-inner {
+  max-width: 640px;
+}
+
+.about-inner p {
+  color: var(--color-text-muted-solid);
+  font-size: 15.5px;
+}
+
+.services-section h2,
+.contacts-section h2 {
+  text-align: center;
+  margin-bottom: 36px;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.service-card {
+  text-align: center;
+  padding: 24px 16px;
+  background: var(--color-surface);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-soft);
+  transition: transform var(--transition-medium), box-shadow var(--transition-medium);
+}
+
+.service-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-medium);
+}
+
+.service-icon {
+  color: var(--color-accent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  margin: 0 auto 14px;
+  background: var(--color-bg-soft);
+  border-radius: 50%;
+}
+
+.service-card h3 {
+  font-size: 16px;
+  margin-bottom: 6px;
+}
+
+.service-card p {
+  font-size: 13.5px;
+  color: var(--color-text-muted-solid);
+  margin: 0;
+}
+
+.contacts-section {
+  text-align: center;
+  background: var(--color-bg-soft);
+}
+
+.contacts-inner {
+  max-width: 480px;
+}
+
+.contacts-address,
+.contacts-hours {
+  color: var(--color-text-muted-solid);
+  font-size: 15px;
+}
+
+.contacts-address {
+  margin-bottom: 4px;
+}
+
+.contacts-hours {
+  margin-bottom: 24px;
+}
+
+/* ==================== FOOTER ==================== */
+
+.site-footer {
+  background: #2A2823;
+  color: #E8E2D6;
+  padding: 40px 20px;
+}
+
+.footer-inner {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  align-items: flex-start;
+}
+
+.footer-brand .logo-text {
+  color: #fff;
+}
+
+.footer-brand p {
+  color: #A69C89;
+  font-size: 13px;
+  margin: 6px 0 0;
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  font-size: 14px;
+}
+
+.footer-links a {
+  color: #D8D0C0;
+  transition: color var(--transition-fast);
+}
+
+.footer-links a:hover {
+  color: var(--color-accent);
+}
+
+/* ==================== FLOATING TELEGRAM ==================== */
+
+.floating-telegram {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  z-index: 30;
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--shadow-medium);
+  transition: transform var(--transition-fast);
+}
+
+.floating-telegram:hover {
+  transform: scale(1.06);
+}

@@ -1,0 +1,70 @@
+/* ====================================================================
+   RESPONSIVE — MOBIL BIRINCHI. Bazaviy stillar telefon uchun,
+   bu yerda planshet va kompyuter uchun kengaytiriladi.
+   ==================================================================== */
+
+/* ---- Planshet (>= 640px) ---- */
+@media (min-width: 640px) {
+  .product-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+  }
+
+  .services-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .hero-content h1 {
+    font-size: 38px;
+  }
+
+  .footer-inner {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+}
+
+/* ---- Kichik kompyuter / katta planshet (>= 860px) ---- */
+@media (min-width: 860px) {
+  .main-nav {
+    display: flex;
+  }
+
+  .catalog-toolbar {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .search-sort {
+    max-width: 460px;
+  }
+
+  .hero {
+    min-height: 68vh;
+  }
+}
+
+/* ---- Kompyuter (>= 1080px) ---- */
+@media (min-width: 1080px) {
+  .product-grid {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+  }
+
+  .hero-content h1 {
+    font-size: 46px;
+  }
+
+  .hero-content p {
+    font-size: 18px;
+  }
+}
+
+/* ---- Kichik ekranlarda savat/sheet enini to'liq qilish ---- */
+@media (max-width: 400px) {
+  .cart-panel {
+    max-width: 100%;
+  }
+}

@@ -1,0 +1,42 @@
+/* ====================================================================
+   HERO — birinchi ekran
+   ==================================================================== */
+
+.hero {
+  position: relative;
+  min-height: 62vh;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    linear-gradient(180deg, rgba(58,54,47,0.35) 0%, rgba(58,54,47,0.55) 100%),
+    radial-gradient(ellipse at 30% 20%, rgba(176,141,87,0.35), transparent 60%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='800' height='800' viewBox='0 0 800 800'%3E%3Crect width='800' height='800' fill='%232B2823'/%3E%3Ccircle cx='400' cy='260' r='140' fill='none' stroke='%23B08D57' stroke-width='3' opacity='0.5'/%3E%3Cline x1='400' y1='120' x2='400' y2='40' stroke='%23B08D57' stroke-width='3' opacity='0.5'/%3E%3Cline x1='290' y1='190' x2='210' y2='120' stroke='%23B08D57' stroke-width='3' opacity='0.5'/%3E%3Cline x1='510' y1='190' x2='590' y2='120' stroke='%23B08D57' stroke-width='3' opacity='0.5'/%3E%3Cline x1='290' y1='330' x2='210' y2='400' stroke='%23B08D57' stroke-width='3' opacity='0.5'/%3E%3Cline x1='510' y1='330' x2='590' y2='400' stroke='%23B08D57' stroke-width='3' opacity='0.5'/%3E%3Ccircle cx='400' cy='260' r='24' fill='%23B08D57' opacity='0.6'/%3E%3C/svg%3E");
+  background-size: cover;
+  background-position: center;
+}
+
+.hero-content {
+  color: #FFFFFF;
+  text-align: center;
+  max-width: 560px;
+}
+
+.hero-content h1 {
+  color: #FFFFFF;
+  font-size: 32px;
+  margin-bottom: 0.4em;
+}
+
+.hero-content p {
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 16px;
+  margin-bottom: 1.6em;
+}

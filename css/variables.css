@@ -1,0 +1,57 @@
+/* ====================================================================
+   O'ZGARUVCHILAR — rang, shrift, bo'shliq, soya. Dizaynni shu yerdan
+   markazlashtirilgan holda boshqarish mumkin.
+   ==================================================================== */
+
+:root {
+  /* Rang palitrasi — 3 ta asosiy rang: krem fon, grafit matn, oltin-bronza urg'u */
+  --color-bg: #FAF6EF;
+  --color-bg-soft: #F3ECE1;
+  --color-surface: #FFFFFF;
+  --color-text: #3A362F;
+  --color-text-muted: #78716355;
+  --color-text-muted-solid: #8A8378;
+  --color-accent: #B08D57;
+  --color-accent-dark: #93714139;
+  --color-accent-dark-solid: #93713F;
+  --color-border: #E8E0D2;
+
+  --color-status-ok: #6E8F6C;
+  --color-status-out: #B25B4A;
+  --color-status-order: #B08D57;
+
+  /* Shriftlar */
+  --font-heading: "Playfair Display", Georgia, serif;
+  --font-body: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Radius va soya — kichik radius, yumshoq soya */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --shadow-soft: 0 4px 20px rgba(58, 54, 47, 0.06);
+  --shadow-medium: 0 8px 32px rgba(58, 54, 47, 0.12);
+  --shadow-strong: 0 16px 48px rgba(58, 54, 47, 0.20);
+
+  /* Animatsiya vaqti — mayin va sekin */
+  --transition-fast: 200ms ease;
+  --transition-medium: 300ms ease;
+  --transition-slow: 400ms cubic-bezier(0.22, 1, 0.36, 1);
+
+  --header-height: 64px;
+  --container-width: 1200px;
+}
+
+/* Qorong'i rejim (dark mode) */
+:root.dark {
+  --color-bg: #211F1B;
+  --color-bg-soft: #2A2823;
+  --color-surface: #2A2823;
+  --color-text: #F0EBE0;
+  --color-text-muted: #C9C2B455;
+  --color-text-muted-solid: #B5AC9C;
+  --color-accent: #C9A36E;
+  --color-border: #3A362F;
+
+  --shadow-soft: 0 4px 20px rgba(0, 0, 0, 0.25);
+  --shadow-medium: 0 8px 32px rgba(0, 0, 0, 0.35);
+  --shadow-strong: 0 16px 48px rgba(0, 0, 0, 0.45);
+}

@@ -1,0 +1,20 @@
+Bu papkaga mahsulot rasmlarini qo'ying.
+
+QOIDA: fayl nomi data/products.json ichidagi "images" ro'yxatiga aynan mos
+bo'lishi kerak. Masalan, agar json ichida:
+
+  "images": ["images/lyu-001-1.jpg", "images/lyu-001-2.jpg"]
+
+deyilgan bo'lsa, shu ikki faylni aynan shu nom bilan ushbu papkaga
+joylashtiring: images/lyu-001-1.jpg va images/lyu-001-2.jpg
+
+Hozircha rasmlar yo'q — sayt avtomatik ravishda o'rniga chiroyli
+placeholder (belgi + mahsulot nomi) ko'rsatadi. Rasm qo'yilgan zahoti
+u avtomatik almashadi, kodda hech narsa o'zgartirish shart emas.
+
+Rasm talablari (tavsiya):
+- Format: .jpg yoki .webp
+- Nisbat: kvadrat (1:1), masalan 800x800 yoki 1000x1000 piksel
+- Hajmi: 150-300 KB atrofida (siqilgan holda)
+
+Batafsil yo'riqnoma — loyihaning bosh papkasidagi README.md faylida.

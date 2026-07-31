@@ -1,0 +1,158 @@
+[
+  {
+    "id": "lyu-001",
+    "name": { "uz": "Kristall lyustra \"Imperial\"", "ru": "Хрустальная люстра \"Imperial\"" },
+    "category": "lyustra",
+    "price": 3250000,
+    "status": "mavjud",
+    "images": ["images/lyu-001-1.jpg", "images/lyu-001-2.jpg"],
+    "description": {
+      "uz": "Zamonaviy va klassik uslubni birlashtirgan kristall lyustra. Mehmonxona va zal uchun ideal, xonaga hashamat va yorug'lik baxsh etadi.",
+      "ru": "Хрустальная люстра, сочетающая современный и классический стиль. Идеальна для гостиной и зала, добавляет роскоши и света."
+    },
+    "specs": { "size": "60 sm", "material": "kristall", "socket": "E14", "lamps": 8, "power": "40W", "color": "oltin" }
+  },
+  {
+    "id": "lyu-002",
+    "name": { "uz": "Minimalist lyustra \"Aura\"", "ru": "Минималистичная люстра \"Aura\"" },
+    "category": "lyustra",
+    "price": 1450000,
+    "status": "mavjud",
+    "images": ["images/lyu-002-1.jpg", "images/lyu-002-2.jpg"],
+    "description": {
+      "uz": "Sodda va nafis chiziqlarga ega lyustra. Zamonaviy oshxona va yotoqxonalar uchun mos keladi.",
+      "ru": "Люстра с простыми и изящными линиями. Подходит для современных кухонь и спален."
+    },
+    "specs": { "size": "45 sm", "material": "metall", "socket": "E27", "lamps": 5, "power": "25W", "color": "qora" }
+  },
+  {
+    "id": "lyu-003",
+    "name": { "uz": "Yog'och uslubdagi lyustra \"Loft\"", "ru": "Люстра в стиле \"Loft\"" },
+    "category": "lyustra",
+    "price": 1980000,
+    "status": "buyurtma asosida",
+    "images": ["images/lyu-003-1.jpg", "images/lyu-003-2.jpg"],
+    "description": {
+      "uz": "Loft uslubidagi, yog'och va metall aralashmasidan yasalgan noyob lyustra. Restoran va kafelar uchun ham mos.",
+      "ru": "Уникальная люстра в стиле лофт из дерева и металла. Подходит также для ресторанов и кафе."
+    },
+    "specs": { "size": "70 sm", "material": "yog'och, metall", "socket": "E27", "lamps": 6, "power": "36W", "color": "jigarrang" }
+  },
+  {
+    "id": "bra-001",
+    "name": { "uz": "Devor chirog'i \"Luna\"", "ru": "Настенное бра \"Luna\"" },
+    "category": "bra",
+    "price": 420000,
+    "status": "mavjud",
+    "images": ["images/bra-001-1.jpg", "images/bra-001-2.jpg"],
+    "description": {
+      "uz": "Yumshoq yorug'lik beruvchi devor chirog'i. Yotoqxona va koridorlar uchun qulay.",
+      "ru": "Настенное бра с мягким освещением. Удобно для спальни и коридоров."
+    },
+    "specs": { "size": "20 sm", "material": "metall, shisha", "socket": "E14", "lamps": 1, "power": "8W", "color": "kumush" }
+  },
+  {
+    "id": "bra-002",
+    "name": { "uz": "Devor chirog'i \"Vintage\"", "ru": "Настенное бра \"Vintage\"" },
+    "category": "bra",
+    "price": 380000,
+    "status": "mavjud",
+    "images": ["images/bra-002-1.jpg", "images/bra-002-2.jpg"],
+    "description": {
+      "uz": "Retro uslubdagi devor chirog'i, mis rangdagi korpus bilan. Kabinet va mehmonxonalarga mos.",
+      "ru": "Настенное бра в ретро-стиле с корпусом медного цвета. Подходит для кабинета и гостиной."
+    },
+    "specs": { "size": "18 sm", "material": "metall", "socket": "E14", "lamps": 2, "power": "10W", "color": "bronza" }
+  },
+  {
+    "id": "bra-003",
+    "name": { "uz": "Devor chirog'i \"Nordic\"", "ru": "Настенное бра \"Nordic\"" },
+    "category": "bra",
+    "price": 0,
+    "status": "tugagan",
+    "images": ["images/bra-003-1.jpg", "images/bra-003-2.jpg"],
+    "description": {
+      "uz": "Skandinaviya uslubidagi sodda va zamonaviy devor chirog'i.",
+      "ru": "Простое и современное настенное бра в скандинавском стиле."
+    },
+    "specs": { "size": "15 sm", "material": "metall", "socket": "E27", "lamps": 1, "power": "9W", "color": "oq" }
+  },
+  {
+    "id": "lmp-001",
+    "name": { "uz": "LED lampochka 9W", "ru": "LED лампочка 9W" },
+    "category": "lampochka",
+    "price": 25000,
+    "status": "mavjud",
+    "images": ["images/lmp-001-1.jpg"],
+    "description": {
+      "uz": "Energiya tejamkor LED lampochka, uzoq muddat xizmat qiladi. Barcha standart patronlarga mos.",
+      "ru": "Энергосберегающая LED лампочка с долгим сроком службы. Подходит ко всем стандартным патронам."
+    },
+    "specs": { "size": "6 sm", "material": "plastik, alyuminiy", "socket": "E27", "lamps": 1, "power": "9W", "color": "issiq oq" }
+  },
+  {
+    "id": "lmp-002",
+    "name": { "uz": "Filament lampochka \"Edison\"", "ru": "Филаментная лампочка \"Edison\"" },
+    "category": "lampochka",
+    "price": 45000,
+    "status": "mavjud",
+    "images": ["images/lmp-002-1.jpg"],
+    "description": {
+      "uz": "Retro uslubdagi filament lampochka, dekorativ lyustralar uchun ideal.",
+      "ru": "Филаментная лампочка в ретро-стиле, идеальна для декоративных люстр."
+    },
+    "specs": { "size": "10 sm", "material": "shisha, metall", "socket": "E27", "lamps": 1, "power": "6W", "color": "amber" }
+  },
+  {
+    "id": "ugl-001",
+    "name": { "uz": "Uy ichidagi ugalok \"Tosca\"", "ru": "Торшер \"Tosca\"" },
+    "category": "ugalok",
+    "price": 980000,
+    "status": "mavjud",
+    "images": ["images/ugl-001-1.jpg", "images/ugl-001-2.jpg"],
+    "description": {
+      "uz": "Zamonaviy uslubdagi turg'un chiroq (torshер). O'qish burchagi va mehmonxona uchun qulay.",
+      "ru": "Торшер в современном стиле. Удобен для уголка для чтения и гостиной."
+    },
+    "specs": { "size": "150 sm", "material": "metall, mato", "socket": "E27", "lamps": 1, "power": "15W", "color": "grafit" }
+  },
+  {
+    "id": "ugl-002",
+    "name": { "uz": "Uy ichidagi ugalok \"Marble\"", "ru": "Торшер \"Marble\"" },
+    "category": "ugalok",
+    "price": 1150000,
+    "status": "buyurtma asosida",
+    "images": ["images/ugl-002-1.jpg", "images/ugl-002-2.jpg"],
+    "description": {
+      "uz": "Marmar taqlidi asosga ega hashamatli turg'un chiroq.",
+      "ru": "Роскошный торшер с основанием под мрамор."
+    },
+    "specs": { "size": "160 sm", "material": "marmar taqlidi, metall", "socket": "E27", "lamps": 1, "power": "12W", "color": "oq-oltin" }
+  },
+  {
+    "id": "led-001",
+    "name": { "uz": "LED lenta 5 metr (RGB)", "ru": "LED лента 5 метров (RGB)" },
+    "category": "led",
+    "price": 195000,
+    "status": "mavjud",
+    "images": ["images/led-001-1.jpg"],
+    "description": {
+      "uz": "Rang almashtiriladigan LED lenta, pult bilan boshqariladi. Bezak yoritish uchun ajoyib yechim.",
+      "ru": "LED лента с изменением цвета, управляется пультом. Отличное решение для декоративного освещения."
+    },
+    "specs": { "size": "500 sm", "material": "silikon, mis", "socket": "USB/12V", "lamps": 300, "power": "24W", "color": "RGB" }
+  },
+  {
+    "id": "led-002",
+    "name": { "uz": "LED panel kvadrat 24W", "ru": "LED панель квадратная 24W" },
+    "category": "led",
+    "price": 165000,
+    "status": "mavjud",
+    "images": ["images/led-002-1.jpg"],
+    "description": {
+      "uz": "Ofis va oshxona shiftlariga o'rnatiladigan tekis LED panel. Yorqin va bir tekis yorug'lik beradi.",
+      "ru": "Плоская LED панель для потолков офиса и кухни. Даёт яркий и равномерный свет."
+    },
+    "specs": { "size": "30x30 sm", "material": "alyuminiy, plastik", "socket": "yopishtirilgan", "lamps": 1, "power": "24W", "color": "sovuq oq" }
+  }
+]
